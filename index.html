@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abinesh | BE Student &amp; Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Abinesh, a BE Computer Science student (Class of 2028) from Pollachi, Coimbatore, Tamil Nadu, India." />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./static/css/style.css" />
+</head>
+<body>
+  <!-- ================= NAVIGATION & HOME ================= -->
+  <header id="header">
+    <div class="nav-wrapper">
+      <div class="container">
+        <nav aria-label="Primary Navigation">
+          <a href="#header" class="logo"><span>A</span>binesh.</a>
+
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="menu-close-item">
+              <button type="button" class="icon-btn" id="closeMenuBtn" aria-label="Close navigation menu">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+              </button>
+            </li>
+          </ul>
+
+          <div class="nav-controls">
+            <button
+              type="button"
+              class="theme-toggle-btn"
+              id="themeToggleBtn"
+              aria-label="Switch to light mode"
+              aria-pressed="false"
+              title="Toggle Dark / Light Mode"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+              <span class="theme-label">Light</span>
+            </button>
+
+            <button type="button" class="icon-btn menu-open-btn" id="openMenuBtn" aria-label="Open navigation menu">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="hero-grid">
+        <div class="header-text">
+          <div class="hero-location-pill">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Pollachi, Coimbatore, Tamil Nadu, India</span>
+          </div>
+          <p class="hero-role">BE Student (Class of 2028) &bull; Aspiring Web Developer</p>
+          <h1>Hi, I'm <span>Abinesh</span>.<br />I build clean, practical web apps.</h1>
+          <p class="hero-summary">
+            I'm a Bachelor of Engineering (BE) student focused on frontend interfaces, Python/Flask backends, and database-driven projects that solve everyday problems.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="./static/docs/Abinesh_Resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download CV</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+          <div class="hero-meta-row">
+            <div class="meta-chip">
+              <strong>Current Status</strong>
+              <span>BE Student</span>
+            </div>
+            <div class="meta-chip">
+              <strong>Degree</strong>
+              <span>Bachelor of Engineering (BE)</span>
+            </div>
+            <div class="meta-chip">
+              <strong>Expected Completion</strong>
+              <span>2028</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="./static/images/profile.jpg" alt="Abinesh — BE Student" loading="eager" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ABOUT ME ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-sidebar">
+            <div class="about-img-wrap">
+              <img src="./static/images/profile.jpg" alt="Abinesh portrait" loading="lazy" />
+            </div>
+            <div class="student-info-card">
+              <h3>Quick Profile</h3>
+              <ul>
+                <li>
+                  <span class="info-label">Name</span>
+                  <span class="info-value">Abinesh</span>
+                </li>
+                <li>
+                  <span class="info-label">Status</span>
+                  <span class="info-value">BE Student</span>
+                </li>
+                <li>
+                  <span class="info-label">Degree</span>
+                  <span class="info-value">Bachelor of Engineering (BE)</span>
+                </li>
+                <li>
+                  <span class="info-label">Expected Year</span>
+                  <span class="info-value">2028</span>
+                </li>
+                <li>
+                  <span class="info-label">Location</span>
+                  <span class="info-value location-inline">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Pollachi, Coimbatore, Tamil Nadu, India
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-kicker">About Me</span>
+            <h2 class="sub-title">A curious student building step-by-step on the web.</h2>
+            <p class="about-bio">
+              Hello! I'm <strong>Abinesh</strong>, a Bachelor of Engineering (BE) student from
+              <strong>Pollachi, Coimbatore, Tamil Nadu, India</strong>, expected to graduate in <strong>2028</strong>.
+              I enjoy learning how frontend design, backend APIs, and databases fit together in real applications.
+            </p>
+            <p class="about-bio">
+              Instead of only reading theory, I like turning practical ideas into working software—whether that is a cinema ticket booking interface, a campus parking slot tracker, or a clean login verification system. I focus on writing readable code, keeping layouts accessible across devices, and steadily improving my engineering fundamentals.
+            </p>
+            <div class="about-actions">
+              <a href="#education" class="btn btn-outline">My Education Timeline</a>
+              <a href="./static/docs/Abinesh_Resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Resume</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION TIMELINE ================= -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <span class="section-kicker">Academic Journey</span>
+        <h2 class="sub-title">Education</h2>
+        <p class="section-subtitle">My academic progression from school to my Bachelor of Engineering degree.</p>
+
+        <div class="timeline" aria-label="Education timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <span class="timeline-badge">Completed</span>
+                <span class="timeline-year">Secondary School</span>
+              </div>
+              <h3>10th Standard (SSLC)</h3>
+              <p class="timeline-place">Pollachi, Coimbatore, Tamil Nadu, India</p>
+              <p class="timeline-desc">
+                Completed secondary schooling with a strong foundation in Mathematics, Science, and early problem-solving skills.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <span class="timeline-badge">Completed</span>
+                <span class="timeline-year">Higher Secondary</span>
+              </div>
+              <h3>12th Standard (HSC)</h3>
+              <p class="timeline-place">Pollachi, Coimbatore, Tamil Nadu, India</p>
+              <p class="timeline-desc">
+                Completed higher secondary education focusing on Mathematics, Physics, and Computer Science, which sparked my interest in programming and web development.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item is-current">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <span class="timeline-badge badge-active">Current Status: BE Student</span>
+                <span class="timeline-year">Expected Completion: 2028</span>
+              </div>
+              <h3>Bachelor of Engineering (BE)</h3>
+              <p class="timeline-place">Computer Science &amp; Engineering &bull; Tamil Nadu, India</p>
+              <p class="timeline-desc">
+                Currently pursuing my BE degree (graduating in 2028), studying Data Structures, Object-Oriented Programming, Database Management Systems, and building full-stack web projects.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">Technical Capabilities</span>
+            <h2 class="sub-title">Skills</h2>
+            <p class="section-subtitle">Programming languages, web technologies, and tools I work with.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-category">Programming Languages</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <h3>C &amp; C++</h3>
+            <div class="skill-bar" aria-hidden="true">
+              <div class="skill-bar-fill" style="width: 85%;"></div>
+            </div>
+            <p>Problem solving, data structures, pointers, and object-oriented fundamentals</p>
+          </article>
+          
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-category">Programming Languages</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <h3>Python</h3>
+            <div class="skill-bar" aria-hidden="true">
+              <div class="skill-bar-fill" style="width: 88%;"></div>
+            </div>
+            <p>Scripting, backend logic, Flask web APIs, and database integration</p>
+          </article>
+          
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-category">Programming Languages</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <h3>Java</h3>
+            <div class="skill-bar" aria-hidden="true">
+              <div class="skill-bar-fill" style="width: 80%;"></div>
+            </div>
+            <p>Object-oriented programming, collections, and core academic coursework</p>
+          </article>
+          
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-category">Web Development</span>
+              <span class="skill-percent">92%</span>
+            </div>
+            <h3>HTML5 &amp; CSS3</h3>
+            <div class="skill-bar" aria-hidden="true">
+              <div class="skill-bar-fill" style="width: 92%;"></div>
+            </div>
+            <p>Semantic markup, Flexbox, CSS Grid, responsive layouts, and theme variables</p>
+          </article>
+          
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-category">Web Development</span>
+              <span class="skill-percent">86%</span>
+            </div>
+            <h3>JavaScript (ES6+)</h3>
+            <div class="skill-bar" aria-hidden="true">
+              <div class="skill-bar-fill" style="width: 86%;"></div>
+            </div>
+            <p>DOM manipulation, form validation, Fetch API, and localStorage state</p>
+          </article>
+          
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-category">Web Development</span>
+              <span class="skill-percent">83%</span>
+            </div>
+            <h3>Flask &amp; REST APIs</h3>
+            <div class="skill-bar" aria-hidden="true">
+              <div class="skill-bar-fill" style="width: 83%;"></div>
+            </div>
+            <p>Building structured routes, JSON APIs, and server-rendered templates</p>
+          </article>
+          
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-category">Technical &amp; Databases</span>
+              <span class="skill-percent">84%</span>
+            </div>
+            <h3>SQL (MySQL / PostgreSQL / SQLite)</h3>
+            <div class="skill-bar" aria-hidden="true">
+              <div class="skill-bar-fill" style="width: 84%;"></div>
+            </div>
+            <p>Relational schema design, CRUD queries, and SQLAlchemy ORM modeling</p>
+          </article>
+          
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-category">Technical &amp; Databases</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <h3>Git &amp; GitHub</h3>
+            <div class="skill-bar" aria-hidden="true">
+              <div class="skill-bar-fill" style="width: 85%;"></div>
+            </div>
+            <p>Version control, branching workflows, and project documentation</p>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">Selected Work</span>
+            <h2 class="sub-title">My Projects</h2>
+            <p class="section-subtitle">Practical applications built using HTML, CSS, JavaScript, Python/Flask, and SQL databases.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Full-Stack">Full-Stack</button>
+          <button type="button" class="filter-btn" data-category="Frontend">Frontend</button>
+          <button type="button" class="filter-btn" data-category="Backend">Backend</button>
+        </div>
+
+        <div class="projects-grid" id="workList">
+          
+          <article class="project-card" data-id="1">
+            <div class="project-thumb">
+              <img src="./static/images/project-cinemovie.jpg" alt="CineMovie Booking System preview" loading="lazy" />
+              <span class="project-badge">Full-Stack</span>
+            </div>
+
+            <div class="project-body">
+              <h3>CineMovie Booking System</h3>
+              <p class="project-desc">A cinema-themed movie ticket booking web application where users can browse available movies, inspect movie details and show timings, pick seats, and complete ticket bookings.</p>
+
+              
+              <div class="project-features">
+                <h4>Key Features</h4>
+                <ul>
+                  
+                  <li>Browse available movies with ratings, duration, and show details</li>
+                  
+                  <li>Select preferred show timings and theater screens</li>
+                  
+                  <li>Interactive seat selection grid with instant booking summary</li>
+                  
+                  <li>Modern cinema-themed responsive interface</li>
+                  
+                </ul>
+              </div>
+              
+
+              <div class="tech-tags" aria-label="Technologies used">
+                
+                <span>HTML5</span>
+                
+                <span>CSS3</span>
+                
+                <span>JavaScript</span>
+                
+                <span>Python</span>
+                
+                <span>Flask</span>
+                
+                <span>SQLite</span>
+                
+              </div>
+
+              <div class="project-footer">
+                <div class="project-links">
+                  <a href="https://github.com/abinesh-be/cinemovie-booking-system" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    GitHub
+                  </a>
+                  <a href="#projects" class="project-link-btn is-primary" aria-label="Demo not published">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Demo not published
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project-card" data-id="2">
+            <div class="project-thumb">
+              <img src="./static/images/project-parking.jpg" alt="Campus Parking Slot Management System preview" loading="lazy" />
+              <span class="project-badge">Full-Stack</span>
+            </div>
+
+            <div class="project-body">
+              <h3>Campus Parking Slot Management System</h3>
+              <p class="project-desc">A web-based campus parking management application that displays available and occupied parking slots clearly and lets students or staff select and reserve slots.</p>
+
+              
+              <div class="project-features">
+                <h4>Key Features</h4>
+                <ul>
+                  
+                  <li>Visual grid showing available and occupied parking slots in real time</li>
+                  
+                  <li>Click-to-select slot reservation and booking confirmation</li>
+                  
+                  <li>Live count of free vs. occupied slots across campus zones</li>
+                  
+                  <li>Clean, responsive layout for mobile and desktop use</li>
+                  
+                </ul>
+              </div>
+              
+
+              <div class="tech-tags" aria-label="Technologies used">
+                
+                <span>HTML5</span>
+                
+                <span>CSS3</span>
+                
+                <span>JavaScript</span>
+                
+                <span>Flask</span>
+                
+                <span>MySQL</span>
+                
+              </div>
+
+              <div class="project-footer">
+                <div class="project-links">
+                  <a href="https://github.com/abinesh-be/campus-parking-management" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    GitHub
+                  </a>
+                  <a href="#projects" class="project-link-btn is-primary" aria-label="Demo not published">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Demo not published
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project-card" data-id="3">
+            <div class="project-thumb">
+              <img src="./static/images/project-login.jpg" alt="Login Page Verification System preview" loading="lazy" />
+              <span class="project-badge">Frontend</span>
+            </div>
+
+            <div class="project-body">
+              <h3>Login Page Verification System</h3>
+              <p class="project-desc">A secure login and registration interface featuring comprehensive username, email, and password validation with clear, user-friendly success and error feedback.</p>
+
+              
+              <div class="project-features">
+                <h4>Key Features</h4>
+                <ul>
+                  
+                  <li>Clean login and registration form switching</li>
+                  
+                  <li>Username, email format, and password strength verification</li>
+                  
+                  <li>Inline validation rules with clear success and error messages</li>
+                  
+                  <li>Accessible inputs with show/hide password toggle</li>
+                  
+                </ul>
+              </div>
+              
+
+              <div class="tech-tags" aria-label="Technologies used">
+                
+                <span>HTML5</span>
+                
+                <span>CSS3</span>
+                
+                <span>JavaScript</span>
+                
+                <span>Flask</span>
+                
+                <span>SQLAlchemy</span>
+                
+              </div>
+
+              <div class="project-footer">
+                <div class="project-links">
+                  <a href="https://github.com/abinesh-be/login-verification-system" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    GitHub
+                  </a>
+                  <a href="#projects" class="project-link-btn is-primary" aria-label="Demo not published">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Demo not published
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <span class="section-kicker">Experience &amp; Readiness</span>
+        <h2 class="sub-title">Experience</h2>
+        <div class="experience-card">
+          <div class="experience-status-row">
+            <span class="status-pill">BE Student &bull; Open to Internships</span>
+            <span class="experience-period">Academic &amp; Self-Driven Learning</span>
+          </div>
+          <h3>Building Practical Engineering Experience Through Projects</h3>
+          <p>
+            As an undergraduate Bachelor of Engineering student (Class of 2028), I am currently seeking my first software development internship. Rather than listing artificial experience, I focus on applying classroom concepts directly to complete web projects:
+          </p>
+          <ul class="experience-points">
+            <li>Designing structured frontend user interfaces with responsive layouts and accessible form validation.</li>
+            <li>Connecting frontend JavaScript interactions to Flask REST APIs and SQL database storage.</li>
+            <li>Maintaining clean Git repositories, automated unit tests, and reusable code structure.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-left">
+            <span class="section-kicker">Get In Touch</span>
+            <h2 class="sub-title">Contact Me</h2>
+            <p class="contact-lead">
+              Feel free to reach out for student collaborations, internship opportunities, or project feedback.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-info">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Pollachi, Coimbatore, Tamil Nadu, India</span>
+              </div>
+              <div class="contact-info">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <a href="mailto:abinesh.dev@example.com">abinesh.dev@example.com</a>
+              </div>
+            </div>
+
+            <div class="social-links-row">
+              <a href="https://github.com/abinesh-be" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                GitHub
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+
+            <a href="./static/docs/Abinesh_Resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary contact-cv-btn">Download CV</a>
+          </div>
+
+          <div class="contact-right">
+            <form id="contactForm" class="contact-form-card" novalidate>
+              <h3>Send a Message</h3>
+              <label for="contactName">Your Name</label>
+              <input type="text" name="name" id="contactName" placeholder="Enter your name" required />
+
+              <label for="contactEmail">Your Email</label>
+              <input type="email" name="email" id="contactEmail" placeholder="Enter your email address" required />
+
+              <label for="contactMessage">Message</label>
+              <textarea name="message" id="contactMessage" rows="5" placeholder="Write your message..." required></textarea>
+
+              <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Submit Message</button>
+              <span id="msg" role="status" aria-live="polite"></span>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="copyright">
+    <div class="container">
+      <p>
+        &copy; 2026 Abinesh &bull; BE Student (2028) &bull; Pollachi, Coimbatore, Tamil Nadu, India &bull; DB:
+        <strong id="dbStatusBadge">GitHub Pages</strong>
+      </p>
+    </div>
+  </footer>
+
+  <script src="./static/js/app.js"></script>
+</body>
+</html>
